@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "ProblemHub",
+    "slug": "problemhub-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo-mark.png",
+    "scheme": "problemhub",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/logo-mark.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3F8FC"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo-mark.png",
+        "backgroundColor": "#F3F8FC"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
